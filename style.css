@@ -1,0 +1,211 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  background-color: darkgrey;
+}
+.content {
+  background-color: burlywood;
+  border-radius: 5%;
+  border: 0;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+header {
+  border: 0;
+  border-bottom: 0;
+  padding: 5px;
+  width: 400px;
+  height: auto;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+header p {
+  font-size: 0.8em;
+  text-align: center;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 400px;
+  height: auto;
+  border-top: 0;
+}
+.icones main a:hover {
+  background-color: #090101;
+  border-color: #999;
+  color: white;
+}
+
+.icones {
+  border: 0;
+  padding: 5px;
+  width: 400px;
+  height: auto;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-top: 0; /* remove espaço entre corpo e rodapé */
+}
+
+i p {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+.icones main a {
+  text-decoration: none;
+  border: 2px solid black;
+  padding: 0.5em 1em;
+  border-radius: 10px;
+  color: #010101;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  /* icons fixed at left/right */
+  overflow: hidden;
+  width: 90%; /* make the <a> span full container width */
+  height: 40px;
+  gap: 10px; /* small gap between icon and text */
+  margin: 8px;
+}
+.return main a {
+  text-decoration: none;
+  border: 2px solid black;
+  padding: 0.5em 1em;
+  border-radius: 10px;
+  color: #010101;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  /* icons fixed at left/right */
+  overflow: hidden;
+  width: 90%; /* make the <a> span full container width */
+  height: 100px;
+  gap: 10px; /* small gap between icon and text */
+  margin: 8px;
+}
+
+h2,
+p,
+h4 {
+  font-family: Arial, Helvetica, sans-serif;
+}
+header img {
+  width: 80px;
+  height: auto;
+  border-radius: 100%;
+}
+.icones ul {
+  height: 40px;
+}
+.icones img {
+  width: 35px;
+  height: 35px;
+  border-radius: 100%;
+}
+.icones img:hover {
+  width: 40px;
+  height: 40px;
+}
+ul {
+  border: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  list-style-type: none;
+}
+
+/* tamanho menor para os ícones dentro da área */
+.corpo img {
+  width: 40px;
+  height: auto;
+  display: block;
+}
+
+/* estrutura por item: coloca o texto abaixo do ícone */
+.icon-item,
+.menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+footer {
+  border: 2px solid #333; /* borda mais leve */
+  padding: 5px;
+  color: white;
+  width: 95%;
+  height: auto;
+  border-radius: 10px;
+  background-color: black;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto auto;
+  align-items: center;
+  margin: 5%;
+  gap: 10px;
+}
+
+footer i {
+  grid-row: 1 / -1;
+  font-size: 1.5em;
+}
+footer:hover {
+  background-color: #333;
+  border-color: #999;
+}
+.grid-text {
+  grid-area: text;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0;
+}
+
+.grid-text h2,
+.grid-text p {
+  margin: 0;
+}
+.display-text {
+  font-size: 0.6em;
+  margin: 0;
+  flex-direction: column;
+}
+footer p {
+  font-family: Arial;
+  font-size: 0.6em;
+  margin: 0;
+}
+header h2 {
+  font-size: 1.2em;
+  margin: 0;
+}
+h2 {
+  font-size: 0.8em;
+  margin: 0;
+}
